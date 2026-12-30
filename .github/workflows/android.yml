@@ -1,7 +1,4 @@
-
-
 name: Build K.G26 Android APK
-
 on:
   workflow_dispatch:
   push:
